@@ -1,0 +1,1 @@
+{"name":"pool-scout-agent","version":"1.0.0","private":true,"type":"module","description":"Autonomous due-diligence agent for new Solana pools, powered by CoinGecko and GeckoTerminal data","engines":{"node":">=18"},"scripts":{"start":"node server.mjs","test":"node --test"}}

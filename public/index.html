@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pool Scout Agent — Autonomous due diligence for new Solana pools</title>
+<meta name="description" content="An autonomous agent that scouts newly launched Solana pools, investigates them with CoinGecko and GeckoTerminal data, and reports watchlist / monitor / avoid verdicts with evidence.">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">🛰️ Pool Scout Agent</div>
+  <div class="powered">Data by CoinGecko API · GeckoTerminal · Solana</div>
+</header>
+<main>
+  <section class="hero">
+    <h1>An agent that scouts new Solana pools <em>before you ape in.</em></h1>
+    <p class="sub">Pool Scout autonomously scans the newest Solana pools, investigates each
+    candidate with live CoinGecko and GeckoTerminal data, and files a due-diligence report:
+    <strong>watchlist</strong>, <strong>monitor</strong>, or <strong>avoid</strong> — every verdict
+    grounded in fetched evidence, with the full tool-call trace. It never trades.</p>
+    <form id="ask-form">
+      <input id="ask-input" type="text" autocomplete="off"
+        placeholder="Ask the agent: “is BONK safe?”, a mint address, or “scan”">
+      <button id="ask-btn" type="submit">Ask agent</button>
+      <button id="scan-btn" type="button">▶ Run scout scan</button>
+    </form>
+    <p class="hint">Try: <a href="#" data-q="scan">scan</a> ·
+      <a href="#" data-q="is BONK safe?">is BONK safe?</a> ·
+      <a href="#" data-q="check USDC">check USDC</a></p>
+  </section>
+  <section id="status" class="status" hidden></section>
+  <section id="answer" class="card" hidden></section>
+  <section id="report" hidden></section>
+  <section id="trace" class="card" hidden>
+    <h2>Agent tool trace</h2>
+    <ol id="trace-list"></ol>
+  </section>
+  <footer>
+    <p>Scores are market-structure risk scores at fetch time — not safety or investment scores.
+    Unknown data stays unknown and caps the grade. Not financial advice.
+    Agent tools for other agents: <code>GET /api/tools</code></p>
+  </footer>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>
