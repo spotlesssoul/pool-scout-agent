@@ -73,7 +73,7 @@ in `api/`, or any Node host).
 ## Agent tool API (for other agents)
 
 - `GET /api/tools` — tool manifest
-- `GET /api/scan?limit=6` — autonomous scout report with trace
+- `GET /api/scan?limit=4` — autonomous scout report with trace
 - `GET /api/investigate?address=<mint>` — single-token due diligence
 - `GET /api/ask?q=<question>` — natural-language ask ("scan", name, mint)
 - `GET /api/health`

@@ -63,7 +63,7 @@ async function run(path, busyMsg) {
 
 $('#scan-btn').addEventListener('click', async () => {
   try {
-    const report = await run('/api/scan?limit=6', '🛰️ Agent is scouting the newest Solana pools… (free-tier data, up to ~30s)');
+    const report = await run('/api/scan?limit=4', '🛰️ Agent is scouting the newest Solana pools… (free-tier data, up to ~30s)');
     renderReport(report);
     renderTrace(report.trace);
   } catch (err) {

@@ -29,7 +29,7 @@ export default async function handler(req, res) {
     if (url.pathname === '/api/health') return sendJson(res, 200, { ok: true, service: 'pool-scout-agent' });
     if (url.pathname === '/api/tools') return sendJson(res, 200, { agent: 'pool-scout', tools: TOOLS });
     if (url.pathname === '/api/scan') {
-      const limit = Math.min(10, Math.max(1, Number(url.searchParams.get('limit') || 6)));
+      const limit = Math.min(10, Math.max(1, Number(url.searchParams.get('limit') || 4)));
       return sendJson(res, 200, await scoutScan({ limit }));
     }
     if (url.pathname === '/api/investigate') {
